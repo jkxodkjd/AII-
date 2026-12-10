@@ -1,0 +1,5 @@
+bin/cloudflared
+*.config.json
+node_modules/
+*.zip
+.DS_Store

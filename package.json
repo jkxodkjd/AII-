@@ -1,0 +1,35 @@
+{
+  "name": "local-gateway",
+  "version": "1.2.0",
+  "private": true,
+  "description": "纯插件的 OpenAI 兼容网关：引擎里自己监听端口，转发到已配 provider，不依赖 All In APK。原生面板 + 网页面板 + 工具 gateway。",
+  "type": "module",
+  "main": "lib/index.js",
+  "exports": {
+    ".": "./lib/index.js",
+    "./client": "./lib/client.js"
+  },
+  "dsh": {
+    "bundle": { "patch": "./cordis.patch.yml" },
+    "client": { "platform": "web" }
+  },
+  "engines": {
+    "dsh": ">=0.2.1-rc.2 <0.3.0-0"
+  },
+  "dshGo": {
+    "v": 1,
+    "title": { "zh": "本地网关", "en": "Local Gateway" },
+    "icon": "server",
+    "wants": [],
+    "contributes": {
+      "composer.actions": [
+        { "id": "gw-status", "label": { "zh": "网关状态", "en": "Status" }, "icon": "refresh" },
+        { "id": "gw-endpoint", "label": { "zh": "复制接入", "en": "Endpoint" }, "icon": "copy" }
+      ],
+      "composer.strip": [ { "id": "gw-strip", "icon": "server", "panel": "gateway" } ],
+      "panels": [
+        { "id": "gateway", "title": { "zh": "本地网关", "en": "Local Gateway" }, "icon": "server", "placement": ["session.tab", "features"] }
+      ]
+    }
+  }
+}
