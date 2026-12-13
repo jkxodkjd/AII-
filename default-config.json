@@ -1,22 +1,13 @@
 {
   "format": "local-gateway-config",
   "version": 1,
-  "exportedAt": "2026-12-10T07:59:47.735Z",
+  "exportedAt": "2026-12-13T20:06:00.436Z",
   "notice": "含上游 API Key / 令牌明文，仅发给信任的人；导入方在「导入配置」粘贴即可。",
   "config": {
     "host": "127.0.0.1",
     "port": 8848,
     "gatewayKey": "sk-gw-0083498a5982fa5a3c01f25fd1b63283bd83",
     "providers": [
-      {
-        "id": "custom-loomy",
-        "name": "custom-loomy",
-        "api": "openai-completions",
-        "baseURL": "http://127.0.0.1:17890/v1",
-        "apiKey": "sk-6666",
-        "models": [],
-        "enabled": true
-      },
       {
         "id": "custom-2",
         "name": "custom-2",
@@ -32,7 +23,6 @@
           "Gemma-4-31B-IT",
           "GLM-5.3-Flash",
           "Hy4-flash",
-          "Inkling-2-Mini",
           "MiMo-V2.6-Flash",
           "MiniCPM5-2B",
           "MiniCPM-V-4.7-1B",
@@ -56,138 +46,6 @@
           "sensenova-6.8-flash",
           "glm-5.3",
           "sensenova-u1.6-lite"
-        ],
-        "enabled": true
-      },
-      {
-        "id": "custom-agnes",
-        "name": "custom-agnes",
-        "api": "openai-completions",
-        "baseURL": "https://apihub.agnes-ai.com/v1",
-        "apiKey": "sk-NZViRw5ea2looXAC1JQgbrO4D96afdW1YAWkRYLPSKodTgyh",
-        "models": [],
-        "enabled": true
-      },
-      {
-        "id": "custom-ds",
-        "name": "custom-ds",
-        "api": "openai-completions",
-        "baseURL": "http://127.0.0.1:8999/v1",
-        "apiKey": "sk-deepseek",
-        "models": [
-          "deepseek",
-          "deepseek-chat",
-          "deepseek-reasoner"
-        ],
-        "enabled": true
-      },
-      {
-        "id": "custom-loomy-2",
-        "name": "custom-loomy-2",
-        "api": "openai-completions",
-        "baseURL": "https://loomy.b1d.top/v1",
-        "apiKey": "lm-00c706c2e4bf13e4abca111b677273a72d47741c",
-        "models": [
-          "DeepSeek-V4.1-Flash",
-          "qwen-3.8-max",
-          "qwen3.8-flash",
-          "GLM-5.3-Flash"
-        ],
-        "enabled": true
-      },
-      {
-        "id": "custom-sning-45678",
-        "name": "custom-sning-45678",
-        "api": "openai-completions",
-        "baseURL": "https://sning.45678.bond:11765/v1",
-        "apiKey": "sk-f8f2801ef44f7783548aaa87cca72822a4d980be4c29e9cd",
-        "models": [
-          "deepseek-v4-flash",
-          "deepseek-v4.1-flash",
-          "deepseek-v4.1-flash-sg",
-          "gpt-6.1-sol"
-        ],
-        "enabled": true
-      },
-      {
-        "id": "custom-api",
-        "name": "custom-api",
-        "api": "openai-completions",
-        "baseURL": "http://127.0.0.1:8788/v1",
-        "apiKey": "sk-ed002a608d30b1c6b220d4908f51a541e6026759f9e4cd15",
-        "models": [],
-        "enabled": true
-      },
-      {
-        "id": "custom-127-0-0-1",
-        "name": "custom-127-0-0-1",
-        "api": "openai-completions",
-        "baseURL": "http://127.0.0.1:8783/v1",
-        "apiKey": "sk-lingxi",
-        "models": [
-          "blian_qwen38_max",
-          "huoshan_deepseek_v4_1_flash",
-          "huoshan_glm_5_3",
-          "blian_qwen38_flash",
-          "blian_deepseek_v4_pro",
-          "blian_deepseek_v4_flash"
-        ],
-        "enabled": true
-      },
-      {
-        "id": "custom-127-0-0-1-2",
-        "name": "custom-127-0-0-1-2",
-        "api": "openai-completions",
-        "baseURL": "http://127.0.0.1:8789/v1",
-        "apiKey": "sk-webjuhe",
-        "models": [],
-        "enabled": true
-      },
-      {
-        "id": "custom-tabbit",
-        "name": "custom-tabbit",
-        "api": "openai-completions",
-        "baseURL": "http://127.0.0.1:8849/v1",
-        "apiKey": "sk-tabbit-e7eebeeb51ef6686cf2ea95d3788f68e",
-        "models": [],
-        "enabled": true
-      },
-      {
-        "id": "custom-aii",
-        "name": "custom-aii",
-        "api": "openai-completions",
-        "baseURL": "http://127.0.0.1:3425/v1",
-        "apiKey": "mp-1322b92085922e2f58966b841071c4b451e3",
-        "models": [
-          "workbuddy/auto",
-          "workbuddy/hy4-preview",
-          "workbuddy/hy3",
-          "workbuddy/hy3-x",
-          "workbuddy/deepseek-v4.1-flash",
-          "workbuddy/glm-5.3",
-          "workbuddy/glm-5.3-flash",
-          "workbuddy/glm-5.2",
-          "workbuddy/space-bunny",
-          "workbuddy/minimax-m3.1-flash",
-          "workbuddy/minimax-m2.7",
-          "workbuddy/kimi-k3.1-pro",
-          "workbuddy/kimi-k3-1",
-          "workbuddy/kimi-k2.8-preview",
-          "workbuddy/deepseek-v4-pro",
-          "workbuddy/step-5-preview",
-          "workbuddy/mimo-v2.6-pro",
-          "loomy/DeepSeek-V4.1-Flash",
-          "loomy/deepseek-v4-flash-0731",
-          "loomy/MiniMax-M3",
-          "loomy/Kimi-k2.6",
-          "loomy/qwen-3.8-max",
-          "loomy/GLM-5.3-Flash",
-          "loomy/qwen3.8-flash",
-          "loomy/spark-x",
-          "loomy/mimo-v2.5",
-          "loomy/auto",
-          "workbuddy/hunyuan-image-alpha",
-          "workbuddy/hunyuan-image-alpha-edit"
         ],
         "enabled": true
       }
