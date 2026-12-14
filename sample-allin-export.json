@@ -1,0 +1,29 @@
+{
+  "format": "all-in-accounts",
+  "exportedAt": "2026-12-14T00:00:00.000Z",
+  "providers": [
+    {
+      "id": "demo-openai",
+      "name": "Demo OpenAI",
+      "keys": ["sk-DEMO-KEY-1111", "sk-DEMO-KEY-2222"],
+      "accounts": [
+        {
+          "token": "demo-oauth-token-aaa",
+          "models": ["gpt-demo-1", "gpt-demo-2"],
+          "modelMeta": { "gpt-demo-3": { "context": 128000 } }
+        },
+        {
+          "access": "demo-oauth-token-bbb",
+          "models": ["gpt-demo-2", "gpt-demo-4"]
+        }
+      ]
+    },
+    {
+      "id": "demo-routable",
+      "name": "Demo Routable",
+      "keys": ["sk-DEMO-ROUTABLE"],
+      "accounts": [],
+      "baseURL": "https://demo.example.com/v1"
+    }
+  ]
+}
